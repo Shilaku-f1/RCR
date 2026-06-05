@@ -1,20 +1,54 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ✈️ RCR SYSTEM PORTAL
 
-# Run and deploy your AI Studio app
+## 🏢 Kenya Airports Authority Safety Portal  
+### 🛫 Operational Terminal: Eldoret Hub (HKEL)
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/bc2c4d8a-ed90-4ffc-a9d5-9a6b098afd28
+## 📌 Overview
 
-## Run Locally
+The **RCR System Portal** is a full-stack web application designed for managing operational safety reports within an airport environment.
 
-**Prerequisites:**  Node.js
+It provides a structured system for creating, tracking, updating, and managing reports used in daily airport operations.
 
+Built using modern web technologies with a **React frontend ⚛️** and a **Node.js backend 🟢**, the system ensures smooth communication between users and the server through REST APIs.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 🚀 Features
+
+- 🔐 User Authentication (Login System)
+- 🧭 Secure Operational Dashboard
+- 📝 Create Safety Reports
+- 👀 View Submitted Reports
+- ✏️ Edit Existing Reports
+- 🗑️ Delete Reports
+- 🔗 REST API Integration (Frontend ↔ Backend)
+- 📱 Responsive UI (Works on desktop & mobile)
+- ⚙️ Modular Backend Architecture
+
+---
+
+## 🧰 Tech Stack
+
+### 🎨 Frontend
+- ⚛️ React.js
+- 🌐 HTML5
+- 🎨 CSS3 / Tailwind CSS
+- ⚡ JavaScript (ES6+)
+
+### ⚙️ Backend
+- 🟢 Node.js
+- 🚂 Express.js
+
+### 🗄️ Database
+- 🍃 MongoDB / 🛢️ MySQL (update depending on your setup)
+
+### 🛠️ Tools
+- 💻 VS Code
+- 🧪 Postman (API testing)
+- 🐙 Git & GitHub
+
+---
+
+## 📁 Project Structure
